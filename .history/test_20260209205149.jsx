@@ -1,0 +1,6 @@
+const apiKey = "47d01eab5558a84529d21ccd03652df9";
+const apiurl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
+
+const searchBox = document.querySelector(".search input");
+const searchBtn = document.querySelector(".search button");
+const weathericon = document.qu
